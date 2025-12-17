@@ -1,0 +1,51 @@
+<section class="worksection">
+  <div class="worktop">
+    <div>
+      <h4>Our Works</h4>
+      <h1>Excellence from concept  <br>
+to completion</h1>
+    </div>
+    <div>
+      <button>All Portpholio</button>
+    </div>
+
+
+    <div class="cardcontainer2">
+      <div class="cart1"> 
+        <div> <img src="https://demo.awaikenthemes.com/weebix/wp-content/uploads/2024/04/works-img-4.jpg" alt=""></div>
+        <div>
+          <h1>infinite infinative</h1>
+          <p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor  <br>incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+      </div>
+
+       <div class="cart1"> 
+        <div> <img src="https://demo.awaikenthemes.com/weebix/wp-content/uploads/2024/04/works-img-4.jpg" alt=""></div>
+        <div>
+          <h1>infinite infinative</h1>
+          <p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor  <br>incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+       </div>
+
+        <div class="cart1"><div> <img src="https://demo.awaikenthemes.com/weebix/wp-content/uploads/2024/04/works-img-4.jpg" alt=""></div>
+        <div>
+          <h1>infinite infinative</h1>
+          <p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor  <br>incididunt ut labore et dolore magna aliqua.</p>
+        </div></div>
+
+         <div class="cart1"><div> <img src="https://demo.awaikenthemes.com/weebix/wp-content/uploads/2024/04/works-img-4.jpg" alt=""></div>
+        <div>
+          <h1>infinite infinative</h1>
+          <p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor  <br>incididunt ut labore et dolore magna aliqua.</p>
+        </div></div>
+
+    </div>
+  </div>
+</section>
+
+  </div>
+</section>
